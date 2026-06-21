@@ -1,0 +1,10 @@
+{
+  "name": "quiz-kultura-woloska",
+  "version": "1.0.0",
+  "description": "Quiz wiedzy o kulturze wołoskiej z rankingiem i panelem prowadzącego.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "UNLICENSED"
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "9dc73a94-8305-4c16-839e-10f94a06fe16",
+    "clientId": "9dc73a94-8305-4c16-839e-10f94a06fe16",
+    "name": "Monika C",
+    "group": "",
+    "score": 20,
+    "total": 20,
+    "seconds": 654,
+    "submittedAt": "2026-06-21T08:58:47.558Z",
+    "answers": [
+      {
+        "id": "q01",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q02",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q03",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q04",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q05",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q06",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q07",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q08",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q09",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q10",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q11",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q12",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q13",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q14",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q15",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q16",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q17",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q18",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q19",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      },
+      {
+        "id": "q20",
+        "selectedOptionId": "a",
+        "isCorrect": true
+      }
+    ]
+  }
+]

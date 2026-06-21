@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#6e2a17" />
+  <title>Panel prowadzącego | Quiz o kulturze wołoskiej</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell admin-shell">
+    <header class="site-header">
+      <div class="top-logos compact">
+        <img src="assets/logo_sanok.png" alt="SANOK" />
+        <img src="assets/logo_mops.png" alt="MOPS Sanok" />
+        <img src="assets/logo_wolontariat.png" alt="Powiatowe Centrum Wolontariatu" />
+        <img src="assets/logo_caritas.png" alt="Caritas" />
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-card admin-hero">
+        <div class="hero-bg" role="img" aria-label="Karpacki krajobraz z pasterzem i owcami"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Panel prowadzącego</p>
+          <h1>Ranking quizu o kulturze wołoskiej</h1>
+          <p class="lead">Tutaj na żywo zobaczysz wyniki uczestników i wyłonisz zwycięzcę oraz całe podium.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="/">Strona quizu</a>
+            <button class="button button-ghost" id="copyLink" type="button">Kopiuj link dla uczestników</button>
+          </div>
+          <p class="share-link" id="shareLink"></p>
+        </div>
+      </section>
+
+      <section class="admin-grid">
+        <div class="card stat-card">
+          <p class="section-kicker">Zgłoszenia</p>
+          <strong id="statCount">0</strong>
+          <span>uczestników</span>
+        </div>
+        <div class="card stat-card">
+          <p class="section-kicker">Średni wynik</p>
+          <strong id="statAverage">0%</strong>
+          <span>poprawnych odpowiedzi</span>
+        </div>
+        <div class="card stat-card">
+          <p class="section-kicker">Najlepszy czas</p>
+          <strong id="statTime">—</strong>
+          <span>wśród zgłoszeń</span>
+        </div>
+      </section>
+
+      <section class="card leaderboard-card">
+        <div class="section-heading admin-heading">
+          <div>
+            <p class="section-kicker">Na żywo</p>
+            <h2>Podium</h2>
+          </div>
+          <span class="live-pill" id="liveStatus">Łączenie…</span>
+        </div>
+        <div class="podium large" id="podium"></div>
+      </section>
+
+      <section class="card leaderboard-card">
+        <div class="section-heading admin-heading">
+          <div>
+            <p class="section-kicker">Tabela</p>
+            <h2>Wszystkie wyniki</h2>
+          </div>
+          <div class="admin-actions">
+            <button class="button button-small" id="refresh" type="button">Odśwież</button>
+            <button class="button button-small" id="exportCsv" type="button">Eksport CSV</button>
+            <button class="button button-danger button-small" id="resetResults" type="button">Wyczyść wyniki</button>
+          </div>
+        </div>
+        <div class="pin-box">
+          <label>
+            PIN administratora do eksportu i czyszczenia
+            <input type="password" id="adminPin" placeholder="domyślnie: mops2026" />
+          </label>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Miejsce</th>
+                <th>Uczestnik</th>
+                <th>Grupa</th>
+                <th>Punkty</th>
+                <th>Procent</th>
+                <th>Czas</th>
+                <th>Godzina</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card help-card">
+        <p class="section-kicker">Instrukcja techniczna</p>
+        <h2>Jak uruchomić dla grupy?</h2>
+        <ol>
+          <li>Uruchom aplikację na laptopie albo komputerze prowadzącego.</li>
+          <li>Podłącz uczestników do tej samej sieci Wi‑Fi albo udostępnij stronę na hostingu.</li>
+          <li>Podaj uczestnikom link widoczny wyżej. Każdy rozwiązuje quiz na swoim telefonie.</li>
+          <li>Po ostatniej osobie odczytaj podium z tego panelu.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="funding-logos">
+        <img src="assets/logo_kdspp.png" alt="Komitet do spraw Pożytku Publicznego" />
+        <img src="assets/logo_niw.jpg" alt="Narodowy Instytut Wolności" />
+        <img src="assets/logo_nowefio.jpg" alt="NOWEFIO" />
+        <img src="assets/logo_procarpathia.png" alt="Pro Carpathia" />
+        <img src="assets/logo_karpackie.png" alt="Karpackie Inicjatywy Lokalne" />
+        <img src="assets/logo_sanok.png" alt="SANOK" />
+      </div>
+      <p class="funding-text">Sfinansowano ze środków otrzymanych od Narodowego Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego w ramach Rządowego Programu Fundusz Inicjatyw Obywatelskich NOWEFIO na lata 2021-2030 za pośrednictwem Stowarzyszenia na Rzecz Rozwoju i Promocji Podkarpacia „Pro Carpathia”</p>
+    </footer>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="admin.js"></script>
+</body>
+</html>

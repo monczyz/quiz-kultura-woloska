@@ -1,0 +1,262 @@
+[
+  {
+    "id": "q01",
+    "category": "Pasterstwo karpackie",
+    "question": "Z czym najczęściej kojarzy się kultura wołoska w Karpatach?",
+    "options": [
+      {"id": "a", "text": "Z pasterstwem i wypasem owiec"},
+      {"id": "b", "text": "Z żeglugą morską"},
+      {"id": "c", "text": "Z uprawą ryżu"},
+      {"id": "d", "text": "Z górnictwem soli"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Dziedzictwo wołoskie w Karpatach jest silnie związane z pasterstwem, wypasem owiec i gospodarką górską."
+  },
+  {
+    "id": "q02",
+    "category": "Wędrówki stad",
+    "question": "Co oznacza słowo „transhumancja”?",
+    "options": [
+      {"id": "a", "text": "Sezonowe przemieszczanie stad między pastwiskami"},
+      {"id": "b", "text": "Budowanie kamiennych zamków"},
+      {"id": "c", "text": "Ręczne tkanie dywanów miejskich"},
+      {"id": "d", "text": "Zimowe połowy ryb"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Transhumancja to sezonowa wędrówka stad, związana z wykorzystaniem pastwisk w różnych porach roku."
+  },
+  {
+    "id": "q03",
+    "category": "Ludzie pasterstwa",
+    "question": "Jak nazywa się osoba kierująca wypasem owiec i pracą pasterzy?",
+    "options": [
+      {"id": "a", "text": "Baca"},
+      {"id": "b", "text": "Flisak"},
+      {"id": "c", "text": "Młynarz"},
+      {"id": "d", "text": "Górnik"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Baca odpowiada za organizację wypasu, pracę przy stadzie oraz wyrób serów w tradycji pasterskiej."
+  },
+  {
+    "id": "q04",
+    "category": "Ludzie pasterstwa",
+    "question": "Kim jest juhas?",
+    "options": [
+      {"id": "a", "text": "Pomocnikiem pasterza przy stadzie owiec"},
+      {"id": "b", "text": "Malarzem ikon"},
+      {"id": "c", "text": "Kupcem zbożowym"},
+      {"id": "d", "text": "Strażnikiem miejskim"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Juhas pomaga przy wypasie, pilnowaniu owiec i codziennych pracach pasterskich."
+  },
+  {
+    "id": "q05",
+    "category": "Miejsca i budynki",
+    "question": "Czym jest bacówka albo koliba w kulturze pasterskiej?",
+    "options": [
+      {"id": "a", "text": "Szałasem lub miejscem pracy pasterzy i wyrobu serów"},
+      {"id": "b", "text": "Dawną salą sądową"},
+      {"id": "c", "text": "Rodzajem łodzi rzecznej"},
+      {"id": "d", "text": "Kamienną wieżą obronną"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Bacówka/koliba to miejsce związane z życiem pasterzy, wypasem owiec i przetwarzaniem mleka."
+  },
+  {
+    "id": "q06",
+    "category": "Zwyczaje",
+    "question": "Co nazywamy redykiem?",
+    "options": [
+      {"id": "a", "text": "Uroczyste lub sezonowe wyprowadzenie albo powrót owiec z wypasu"},
+      {"id": "b", "text": "Targ z wyrobami ceramicznymi"},
+      {"id": "c", "text": "Zimowe zawody narciarskie"},
+      {"id": "d", "text": "Obrzęd związany wyłącznie z żniwami"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Redyk wiąże się z cyklem pasterskim i wędrówką owiec na pastwiska lub z ich powrotem."
+  },
+  {
+    "id": "q07",
+    "category": "Produkty pasterskie",
+    "question": "Z jakiego mleka tradycyjnie powstawało wiele serów pasterskich w Karpatach?",
+    "options": [
+      {"id": "a", "text": "Z mleka owczego"},
+      {"id": "b", "text": "Z mleka kokosowego"},
+      {"id": "c", "text": "Z mleka sojowego"},
+      {"id": "d", "text": "Z mleka wielbłądziego"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "W tradycji pasterskiej ważne miejsce zajmują sery z mleka owczego."
+  },
+  {
+    "id": "q08",
+    "category": "Produkty pasterskie",
+    "question": "Czym jest bundz?",
+    "options": [
+      {"id": "a", "text": "Świeżym, łagodnym serem owczym"},
+      {"id": "b", "text": "Rodzajem drewnianych sań"},
+      {"id": "c", "text": "Górskim instrumentem dętym"},
+      {"id": "d", "text": "Nazwą stroju weselnego"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Bundz to świeży ser owczy, kojarzony z tradycyjnym przetwórstwem mleka w górach."
+  },
+  {
+    "id": "q09",
+    "category": "Produkty pasterskie",
+    "question": "Czym jest bryndza?",
+    "options": [
+      {"id": "a", "text": "Miękkim, słonym serem owczym"},
+      {"id": "b", "text": "Rodzajem pasterskiego dzwonka"},
+      {"id": "c", "text": "Zdobioną laską pasterską"},
+      {"id": "d", "text": "Nazwą górskiej polany"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Bryndza to ser o wyraźnym, słonym smaku, tradycyjnie związany z przetwórstwem mleka owczego."
+  },
+  {
+    "id": "q10",
+    "category": "Produkty pasterskie",
+    "question": "Który z tych produktów jest najbardziej znanym wędzonym serem górskim?",
+    "options": [
+      {"id": "a", "text": "Oscypek"},
+      {"id": "b", "text": "Chałka"},
+      {"id": "c", "text": "Piernik"},
+      {"id": "d", "text": "Kaszanka"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Oscypek jest jednym z najbardziej rozpoznawalnych tradycyjnych serów górskich."
+  },
+  {
+    "id": "q11",
+    "category": "Krajobraz",
+    "question": "Czym jest hala lub polana w kontekście pasterstwa?",
+    "options": [
+      {"id": "a", "text": "Terenem wykorzystywanym do wypasu zwierząt"},
+      {"id": "b", "text": "Podziemną kopalnią"},
+      {"id": "c", "text": "Salą teatralną"},
+      {"id": "d", "text": "Rodzajem miejskiego rynku"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Hale i polany były ważnymi terenami wypasu, a pasterstwo wpływało na wygląd górskiego krajobrazu."
+  },
+  {
+    "id": "q12",
+    "category": "Dzwonki i stado",
+    "question": "Po co owcom zakładano dzwonki?",
+    "options": [
+      {"id": "a", "text": "Aby łatwiej słyszeć i odnaleźć stado"},
+      {"id": "b", "text": "Aby mierzyć temperaturę powietrza"},
+      {"id": "c", "text": "Aby odstraszać komary w mieście"},
+      {"id": "d", "text": "Aby oznaczać granice państwa"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Dźwięk dzwonków pomagał pasterzom orientować się, gdzie znajduje się stado."
+  },
+  {
+    "id": "q13",
+    "category": "Narzędzia",
+    "question": "Który przedmiot najbardziej pasuje do wyposażenia pasterza?",
+    "options": [
+      {"id": "a", "text": "Laska pasterska"},
+      {"id": "b", "text": "Luneta morska"},
+      {"id": "c", "text": "Pług śnieżny"},
+      {"id": "d", "text": "Maszyna drukarska"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Laska pasterska była praktycznym narzędziem w pracy przy stadzie i poruszaniu się w terenie."
+  },
+  {
+    "id": "q14",
+    "category": "Rzemiosło",
+    "question": "Które zajęcie było naturalnie związane z hodowlą owiec?",
+    "options": [
+      {"id": "a", "text": "Obróbka wełny"},
+      {"id": "b", "text": "Produkcja szkła okiennego"},
+      {"id": "c", "text": "Wyrób cegieł fabrycznych"},
+      {"id": "d", "text": "Budowa statków morskich"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Owce dawały nie tylko mleko, ale też wełnę, z której wykonywano elementy odzieży i wyroby użytkowe."
+  },
+  {
+    "id": "q15",
+    "category": "Dziedzictwo",
+    "question": "Co oznacza dziedzictwo niematerialne?",
+    "options": [
+      {"id": "a", "text": "Tradycje, umiejętności, obrzędy, muzykę i wiedzę przekazywaną między ludźmi"},
+      {"id": "b", "text": "Wyłącznie stare budynki z kamienia"},
+      {"id": "c", "text": "Tylko przedmioty znalezione w muzeum"},
+      {"id": "d", "text": "Wszystko, co zapisano w księgach wieczystych"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Dziedzictwo niematerialne to żywe tradycje, wiedza, obrzędy, muzyka, język i umiejętności przekazywane z pokolenia na pokolenie."
+  },
+  {
+    "id": "q16",
+    "category": "Kultura Karpat",
+    "question": "Jaki wpływ miało pasterstwo wołoskie na kulturę Karpat?",
+    "options": [
+      {"id": "a", "text": "Wpłynęło na gospodarkę, zwyczaje, nazewnictwo, krajobraz i produkty lokalne"},
+      {"id": "b", "text": "Zastąpiło całkowicie wszystkie inne tradycje"},
+      {"id": "c", "text": "Dotyczyło tylko życia wielkich miast"},
+      {"id": "d", "text": "Nie miało żadnego znaczenia kulturowego"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Dziedzictwo wołoskie jest widoczne m.in. w pasterstwie, nazewnictwie, zwyczajach, krajobrazie i produktach regionalnych."
+  },
+  {
+    "id": "q17",
+    "category": "Cykl pasterski",
+    "question": "Z czym był związany tradycyjny cykl pasterski?",
+    "options": [
+      {"id": "a", "text": "Z porami roku, wyjściem stad na wypas i powrotem z pastwisk"},
+      {"id": "b", "text": "Z rozkładem jazdy pociągów"},
+      {"id": "c", "text": "Z terminami miejskich pokazów mody"},
+      {"id": "d", "text": "Z kalendarzem rejsów morskich"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Praca pasterzy była związana z rytmem przyrody i sezonowym wypasem zwierząt."
+  },
+  {
+    "id": "q18",
+    "category": "Muzyka i sygnały",
+    "question": "Dlaczego w kulturze pasterskiej ważne były dźwięki, śpiew i instrumenty?",
+    "options": [
+      {"id": "a", "text": "Pomagały w komunikacji, obrzędach i budowaniu wspólnoty"},
+      {"id": "b", "text": "Służyły wyłącznie do nauki matematyki"},
+      {"id": "c", "text": "Zastępowały mapy samochodowe"},
+      {"id": "d", "text": "Były potrzebne tylko w kopalniach"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Muzyka, śpiew i sygnały pasterskie to część dziedzictwa i praktycznego życia ludzi gór."
+  },
+  {
+    "id": "q19",
+    "category": "Szlak kulturowy",
+    "question": "Jaki jest główny sens Szlaku Kultury Wołoskiej?",
+    "options": [
+      {"id": "a", "text": "Przypominać i pokazywać ślady dziedzictwa pasterskiego w Karpatach"},
+      {"id": "b", "text": "Promować wyłącznie nowoczesne centra handlowe"},
+      {"id": "c", "text": "Zastąpić lokalne tradycje kulturą miejską"},
+      {"id": "d", "text": "Ograniczyć dostęp do wiedzy regionalnej"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Szlak Kultury Wołoskiej popularyzuje dziedzictwo pasterskie i wspólne tradycje karpackie."
+  },
+  {
+    "id": "q20",
+    "category": "Ochrona tradycji",
+    "question": "Dlaczego warto poznawać kulturę wołoską?",
+    "options": [
+      {"id": "a", "text": "Bo pomaga zrozumieć wspólne dziedzictwo Karpat i chronić lokalną pamięć"},
+      {"id": "b", "text": "Bo dotyczy wyłącznie odległych oceanów"},
+      {"id": "c", "text": "Bo nie ma żadnego związku z regionem"},
+      {"id": "d", "text": "Bo służy tylko do rywalizacji sportowej"}
+    ],
+    "correctOptionId": "a",
+    "explanation": "Kultura wołoska pomaga opowiadać o wspólnym dziedzictwie Karpat, dawnym pasterstwie i tradycjach lokalnych społeczności."
+  }
+]

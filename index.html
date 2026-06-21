@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#6e2a17" />
+  <title>Quiz wiedzy o kulturze wołoskiej</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header" aria-label="Logotypy organizatorów">
+      <a class="skip-link" href="#main">Przejdź do quizu</a>
+      <div class="top-logos">
+        <img src="assets/logo_sanok.png" alt="SANOK" />
+        <img src="assets/logo_mops.png" alt="MOPS Sanok" />
+        <img src="assets/logo_wolontariat.png" alt="Powiatowe Centrum Wolontariatu" />
+        <img src="assets/logo_caritas.png" alt="Caritas" />
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero-card">
+        <div class="hero-bg" role="img" aria-label="Karpacki krajobraz z pasterzem, owcami i drewnianymi chatami"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Quiz edukacyjny</p>
+          <h1>Jak dobrze znasz kulturę wołoską?</h1>
+          <p class="lead">Sprawdź wiedzę o pasterstwie karpackim, redyku, bacówce, serach owczych, tradycjach i dziedzictwie Wołochów. Liczą się punkty, a przy remisie — krótszy czas odpowiedzi.</p>
+          <div class="visual-note">🌿 Pasterstwo • Karpaty • Tradycja • Dziedzictwo</div>
+          <div class="hero-actions">
+            <button class="button button-primary" id="goToStart">Rozpocznij quiz</button>
+            <a class="button button-ghost" href="admin.html">Panel prowadzącego</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="card intro-card" id="startPanel">
+        <div>
+          <p class="section-kicker">Zasady</p>
+          <h2>Najpierw wpisz podpis uczestnika</h2>
+          <p>Najlepiej: imię i pierwsza litera nazwiska, np. „Anna K.”. Po zakończeniu wynik trafi do wspólnego rankingu.</p>
+        </div>
+        <form id="participantForm" class="participant-form">
+          <label>
+            Imię / podpis uczestnika
+            <input type="text" name="name" autocomplete="name" maxlength="60" placeholder="np. Anna K." required />
+          </label>
+          <label>
+            Grupa / opcjonalnie
+            <select name="group">
+              <option value="">Nie wybieram</option>
+              <option>dzieci / młodzież</option>
+              <option>rodziny</option>
+              <option>seniorzy</option>
+              <option>pracownicy / opiekunowie</option>
+              <option>wolontariusze</option>
+            </select>
+          </label>
+          <button class="button button-primary" type="submit">Start</button>
+        </form>
+      </section>
+
+      <section class="card quiz-card hidden" id="quizPanel" aria-live="polite">
+        <div class="quiz-topline">
+          <span id="questionCounter">Pytanie 1/20</span>
+          <span id="timer">00:00</span>
+        </div>
+        <div class="progress" aria-hidden="true"><div id="progressBar"></div></div>
+        <p class="category" id="questionCategory"></p>
+        <h2 id="questionText"></h2>
+        <div class="answers" id="answersList"></div>
+        <div class="quiz-nav">
+          <button class="button button-ghost" id="prevQuestion" type="button">Wstecz</button>
+          <button class="button button-primary" id="nextQuestion" type="button">Dalej</button>
+        </div>
+      </section>
+
+      <section class="card result-card hidden" id="resultPanel" aria-live="polite">
+        <p class="section-kicker">Wynik</p>
+        <h2 id="resultTitle">Dziękujemy za udział!</h2>
+        <div class="score-big" id="scoreBig">0/20</div>
+        <p id="resultMeta"></p>
+        <div class="result-actions">
+          <button class="button button-primary" id="showLeaderboard" type="button">Zobacz ranking</button>
+          <button class="button button-ghost" id="showReview" type="button">Zobacz poprawne odpowiedzi</button>
+        </div>
+      </section>
+
+      <section class="card leaderboard-card hidden" id="leaderboardPanel">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Ranking</p>
+            <h2>Podium i tabela wyników</h2>
+          </div>
+          <button class="button button-small" id="refreshLeaderboard" type="button">Odśwież</button>
+        </div>
+        <div class="podium" id="podium"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Miejsce</th>
+                <th>Uczestnik</th>
+                <th>Punkty</th>
+                <th>Czas</th>
+              </tr>
+            </thead>
+            <tbody id="leaderboardBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="card review-card hidden" id="reviewPanel">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Odpowiedzi</p>
+            <h2>Sprawdź poprawne odpowiedzi</h2>
+          </div>
+        </div>
+        <div id="reviewList" class="review-list"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="funding-logos" aria-label="Logotypy programu i partnerów">
+        <img src="assets/logo_kdspp.png" alt="Komitet do spraw Pożytku Publicznego" />
+        <img src="assets/logo_niw.jpg" alt="Narodowy Instytut Wolności" />
+        <img src="assets/logo_nowefio.jpg" alt="NOWEFIO" />
+        <img src="assets/logo_procarpathia.png" alt="Pro Carpathia" />
+        <img src="assets/logo_karpackie.png" alt="Karpackie Inicjatywy Lokalne" />
+        <img src="assets/logo_sanok.png" alt="SANOK" />
+      </div>
+      <p class="funding-text">Sfinansowano ze środków otrzymanych od Narodowego Instytutu Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego w ramach Rządowego Programu Fundusz Inicjatyw Obywatelskich NOWEFIO na lata 2021-2030 za pośrednictwem Stowarzyszenia na Rzecz Rozwoju i Promocji Podkarpacia „Pro Carpathia”</p>
+    </footer>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
